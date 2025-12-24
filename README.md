@@ -1,4 +1,4 @@
-# Event Analytics – Take Home Assignment
+# Event Analytics
 
 ## Overview
 This repository contains my solution to the Event Analytics assessment by amo.
